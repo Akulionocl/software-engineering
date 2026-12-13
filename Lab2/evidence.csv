@@ -1,0 +1,14 @@
+evidence,present,example
+README,1,README.md
+LICENSE,1,COPYING
+CHANGES,1,CHANGELOG.md
+CONTRIBUTING,1,CONTRIBUTING.md
+CODE_OF_CONDUCT,0,
+SECURITY,0,
+CI,1,.github/workflows/ci.yml
+tests,1,crates/ignore/tests/gitignore_matched_path_or_any_parents_tests.gitignore
+docs,0,
+pre-commit,0,
+issue templates,1,.github/ISSUE_TEMPLATE/bug_report.yml
+dependabot,0,
+packaging,1,Cargo.toml

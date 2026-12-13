@@ -1,0 +1,14 @@
+hours=292
+base_cost=116800
+reserve_hours=58
+reserve_cost=23200
+total_budget=140000
+project_duration=28.0000
+critical_path=1.1 -> 1.2 -> 2.1 -> 3.1 -> 4.1 -> 5.1 -> 5.2 -> 6.1 -> 6.2
+p50=28.5325
+p80=29.7645
+p90=30.4831
+on_time=83.7000
+risk_exposure=0.5500
+desh_median=17.1603
+desh_hours=377.5274

@@ -1,0 +1,60 @@
+=== R1. EVIDENCE ===
+       evidence  present                                                                   example
+         README        1                                                                 README.md
+        LICENSE        1                                                                   COPYING
+        CHANGES        1                                                              CHANGELOG.md
+   CONTRIBUTING        1                                                           CONTRIBUTING.md
+CODE_OF_CONDUCT        0                                                                       NaN
+       SECURITY        0                                                                       NaN
+             CI        1                                                  .github/workflows/ci.yml
+          tests        1 crates/ignore/tests/gitignore_matched_path_or_any_parents_tests.gitignore
+           docs        0                                                                       NaN
+     pre-commit        0                                                                       NaN
+issue templates        1                                     .github/ISSUE_TEMPLATE/bug_report.yml
+     dependabot        0                                                                       NaN
+      packaging        1                                                                Cargo.toml
+
+=== R2. TAGS / RELEASES ===
+Tags total (including component crates): 275; strict SemVer tags: 80 (29.1%)
+Examples first: ['0.0.1', '0.0.10', '0.0.8', '0.0.7', '0.0.6']
+Examples last: ['globset-0.4.20', 'ignore-0.4.33', 'ignore-0.4.34', 'globset-0.4.21', '16.0.0']
+Main-product X.Y.Z tags: 80
+Main-product tag interval median=1.0 days (same-day tags included); max=897 days (13.0.0 -> 14.0.0)
+
+=== R3. EVOLUTION ===
+Commit range: 2016-02-27 — 2026-11-24
+Commits=2381, bots=3, non-bot=2378
+First main-product tag: 0.0.1 (2016-09-05), files=35, code_files=17
+Last main-product tag: 16.0.0 (2026-11-22), files=231, code_files=106
+Human commits by year:
+year
+2016    507
+2017    282
+2018    339
+2019    199
+2020    205
+2021    114
+2022     75
+2023    252
+2024    102
+2025    132
+2026    171
+
+=== R4. PEOPLE ===
+Unique non-bot author IDs=555; top-3 share=69.7%
+Bus factor 30%=1
+Bus factor 50%=1
+Bus factor 70%=4
+Files with ownership data=206; owners for 50% files=1
+
+=== R5. PROCESS / CATEGORIES ===
+Merge commits=62; share=2.60%
+Categories by period (%):
+category   адаптація  виправлення  документація  рефакторинг  службові  тести  удосконалення  інше
+period                                                                                            
+2016-2018        7.2         10.6          13.7          2.5       0.4    3.2           21.9  40.5
+2019-2021        6.9          9.8          24.7          1.5       1.4    1.9           16.4  37.3
+2022-2026       12.0          8.6          17.6          3.4       0.8    2.3           17.3  37.8
+
+Sample30 generated: 30 rows (manual labels pending).
+Charts saved in charts/.

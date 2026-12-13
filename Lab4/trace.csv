@@ -1,0 +1,8 @@
+requirement_id,stakeholder_need,acceptance_ids,implementation,reverse_trace
+R1,Коректно зареєструвати заявку,AC-01;AC-07,validate_request;add_request,AC-01;AC-07 -> R1
+R2,Не перевищувати кількість місць,AC-01;AC-02;AC-08,assign_offers;capacity,AC-01;AC-02;AC-08 -> R2
+R3,Чесний порядок за часом та ID,AC-01;AC-03,sort_key,AC-01;AC-03 -> R3
+R4,Передати звільнене місце наступному,AC-04;AC-05,cancel;promote_next,AC-04;AC-05 -> R4
+R5,Не допускати повторних заявок,AC-06,add_request duplicate check,AC-06 -> R5
+R6,Не ламати чергу при скасуванні з середини,AC-05,cancel waiting request,AC-05 -> R6
+R7,Повторюваний результат,AC-09,sort_key;assign_offers,AC-09 -> R7
